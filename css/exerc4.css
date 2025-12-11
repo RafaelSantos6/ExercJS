@@ -1,0 +1,19 @@
+ body { font-family: "Times New Roman", Times, serif; margin: 30px; }
+        h1 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+        p { margin: 10px 0; font-size: 1.1em; }
+        input { padding: 5px; margin-left: 5px; }
+        input[type="button"] {
+            margin-top: 10px;
+            padding: 5px 15px;
+            cursor: pointer;
+            background-color: #f0f0f0;
+            border: 1px solid #999;
+        }
+        #outMedicamento, #outPromocao {
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 1.2em;
+        }
+        #outPromocao {
+            color: #d32f2f;
+        }
